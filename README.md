@@ -1,6 +1,6 @@
 # Poorva Barve
 
-I study how to evaluate AI agents when the specifications, data definitions, or benchmarks they rely on are unreliable. I’m applying to PhD programs for Fall 2027.
+I study how to evaluate AI agents when the specifications, data definitions, or benchmarks they rely on are unreliable. I’m applying to PhD programs for Fall 2027. My paper on benchmark parity experiments was accepted at AGENT 2027, a workshop co-located with ICSE 2027.
 
 [ORCID](https://orcid.org/0009-0009-0312-4125) · [LinkedIn](https://www.linkedin.com/in/poorvabarve/) · [Email](mailto:poorvabarve@gmail.com)
 
