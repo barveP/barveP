@@ -22,6 +22,10 @@ I analyzed 58 published comparisons between original and ported benchmarks in Ha
 
 I’m studying how implementation changes can leave accepted requirements stale and whether automated checks can flag that drift during code review.
 
+### Auditing the BIRD-Interact user simulator
+
+BIRD-Interact is a benchmark where text-to-SQL agents can ask a simulated user for clarification. I audited that simulated user and found a bug that let it consult the hidden SQL solution before it finished screening a question. In one trial on a held-out task, the agent passed with the simulator’s reply and failed when I removed it.
+
 ## Open-source contributions
 
 - **Apache Ossie.** Fixed semantic model parsing, serialization, and conversion bugs that could silently change metric definitions. Four merged pull requests. [#618](https://github.com/apache/ossie/pull/618) · [#388](https://github.com/apache/ossie/pull/388) · [#377](https://github.com/apache/ossie/pull/377) · [#619](https://github.com/apache/ossie/pull/619)
