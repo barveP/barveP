@@ -14,7 +14,7 @@ I ran 1,512 single-turn text-to-SQL trials across three LLMs using 24 controlled
 
 ### How Much Does a Parity Experiment Prove?
 
-I analyzed 58 published comparisons between original and ported benchmarks in Harbor, the evaluation framework behind Terminal-Bench. The range-overlap rule passed 57 comparisons, including one with a 15.6-point gap. Only 22 comparisons showed equivalence within 3 points. Under review at the AGENT workshop at ICSE 2027.
+I analyzed 58 published comparisons between original and ported benchmarks in Harbor, the evaluation framework behind Terminal-Bench. The range-overlap rule passed 57 comparisons, including one with a 15.6-point gap. Only 22 comparisons showed equivalence within 3 points. Accepted at the 2nd International Workshop on Agentic Engineering (AGENT 2027), co-located with ICSE 2027.
 
 [Preprint](https://doi.org/10.5281/zenodo.24075880) · [Code and results](https://github.com/barveP/benchmark-port-parity-study)
 
